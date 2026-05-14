@@ -49,9 +49,9 @@ graph TD;
 *(Note: Live surveillance data and PII are strictly confidential. The following displays system interfaces and neural network preprocessing outputs.)*
 
 <p align="center">
-  <img src="https://via.placeholder.com/400x250/1a1a1a/00FFFF?text=Neural+Net+Preprocessing" width="45%" alt="Preprocessing Evidence">
+  <img src="https://github.com/MrCipher-X/CrimeNet-AI-Criminal-Identification/blob/main/Pre-Processing-evidence.png" width="45%" alt="Preprocessing Evidence">
   &nbsp; &nbsp;
-  <img src="https://via.placeholder.com/400x250/1a1a1a/8A2BE2?text=Live+Detection+Dashboard" width="45%" alt="Live Detection Evidence">
+  <img src="https://github.com/MrCipher-X/CrimeNet-AI-Criminal-Identification/blob/main/Live-Detection.png" width="45%" alt="Live Detection Evidence">
 </p>
 
 ---
